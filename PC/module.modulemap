@@ -1,0 +1,1 @@
+module KitsuNative { header "Native.h" export * }

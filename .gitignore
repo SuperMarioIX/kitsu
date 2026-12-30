@@ -1,0 +1,36 @@
+# Local builds, old distributions and audio generation intermediates
+/.build/
+/.audio/
+/Archive/
+DerivedData/
+xcuserdata/
+__pycache__/
+.DS_Store
+
+# Keep local saves and signing material off GitHub
+slot-*.json
+*.backup
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
+
+# The renderer writes test screenshots here. Keep the README illustrations.
+/Imagini/*.png
+!/Imagini/Akari.png
+!/Imagini/ChestPayout.png
+!/Imagini/Continent.png
+!/Imagini/DragonClimb.png
+!/Imagini/HybridDive.png
+!/Imagini/JadeCavern.png
+!/Imagini/JadeMap.png
+!/Imagini/Mining.png
+!/Imagini/MountainPath.png
+!/Imagini/Pickaxes.png
+!/Imagini/River.png
+!/Imagini/SideQuests.png
+!/Imagini/TigerPaw.png
+!/Imagini/TreasureMap.png
